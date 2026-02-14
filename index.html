@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Travel Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Smart Travel Planner</h1>
+    <p>Plan trips based on budget, dates & preferences</p>
+  </header>
+
+  <section class="planner">
+    <h2>Trip Details</h2>
+
+    <label>
+      Destination
+      <select id="destination">
+        <option value="">Select</option>
+        <option value="goa">Goa</option>
+        <option value="kerala">Kerala</option>
+        <option value="manali">Manali</option>
+        <option value="kashmir">Kashmir</option>
+      </select>
+    </label>
+
+    <label>
+      Days
+      <input type="number" id="days" min="1" max="30">
+    </label>
+
+    <label>
+      Budget (₹)
+      <input type="number" id="budget">
+    </label>
+
+    <label>
+      Travel Type
+      <select id="travelType">
+        <option value="train">Train</option>
+        <option value="bus">Bus</option>
+        <option value="flight">Flight</option>
+      </select>
+    </label>
+
+    <button id="planBtn">Generate Plan</button>
+  </section>
+
+  <section class="output" id="output">
+    <h2>Trip Plan</h2>
+    <div id="result"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
